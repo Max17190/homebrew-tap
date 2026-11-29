@@ -1,25 +1,25 @@
 class Openmax < Formula
-  desc "Open Max: barebones high-performance agent harness TUI"
+  desc "A high-performance, self-extensible coding agent harness in Rust, optimized for prompt caching"
   homepage "https://github.com/Max17190/open-max"
-  version "2026.11.6"
+  version "2026.11.7"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Max17190/open-max/releases/download/v2026.11.6/openmax-aarch64-apple-darwin.tar.xz"
-      sha256 "f7b82de3e16ad4264bb40f06f35b95d8ac3d406e423ddc2669638fe83d1da206"
+      url "https://github.com/Max17190/open-max/releases/download/v2026.11.7/openmax-aarch64-apple-darwin.tar.xz"
+      sha256 "0c52aaf7cb0f77ebacb81908b219ffbe74f8eef066fe5d0463f6ac51ce97e2bb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Max17190/open-max/releases/download/v2026.11.6/openmax-x86_64-apple-darwin.tar.xz"
-      sha256 "049adba2d91e5d5b203530dacc303f70f0aeedfbeb6f047559e129cc66468a91"
+      url "https://github.com/Max17190/open-max/releases/download/v2026.11.7/openmax-x86_64-apple-darwin.tar.xz"
+      sha256 "967433feb2c2a65fe7c2df65b2c8da5e95b208810e2c5d473188451a125d0cac"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Max17190/open-max/releases/download/v2026.11.6/openmax-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e84ac89f1bc6658b0242e7c0bbea24500799471d9baf9b24cc9f09c7042b2cee"
+      url "https://github.com/Max17190/open-max/releases/download/v2026.11.7/openmax-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5a494386714752f793d7a74c311bc4777f96fe5e59dc78635e38d0b26e593a20"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Max17190/open-max/releases/download/v2026.11.6/openmax-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ba4e5e17e52d7374cf2eb151ea58899a4c18ad6010d530fe8d3a4cbc85319fc6"
+      url "https://github.com/Max17190/open-max/releases/download/v2026.11.7/openmax-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "dac7fa0c008a7460c34f9bff48680da3346f4971ff37559cdfbc50c06b116fad"
     end
   end
   license "MIT"
