@@ -1,25 +1,25 @@
 class Openmax < Formula
   desc "A high-performance, self-extensible coding agent harness in Rust, optimized for prompt caching"
   homepage "https://github.com/Max17190/open-max"
-  version "2026.12.9"
+  version "2026.12.10"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Max17190/open-max/releases/download/v2026.12.9/openmax-aarch64-apple-darwin.tar.xz"
-      sha256 "16b363bb99fa2f2c6eb1d2dcdaaaf2a94e5d1eb5f7701bad01cbce596d5f8ef0"
+      url "https://github.com/Max17190/open-max/releases/download/v2026.12.10/openmax-aarch64-apple-darwin.tar.xz"
+      sha256 "caf6cc667ea168c56b4bcf6124fc0528fb23e3285e5c6fa6f42716244c981ce2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Max17190/open-max/releases/download/v2026.12.9/openmax-x86_64-apple-darwin.tar.xz"
-      sha256 "a8549744d0b45338d0ac8c391192aedeb9f56c9147aaa6636cf342d81e24fdb3"
+      url "https://github.com/Max17190/open-max/releases/download/v2026.12.10/openmax-x86_64-apple-darwin.tar.xz"
+      sha256 "ddff1a546ddac65fea54a834c5dea5c67a1b4b4ba2a742af0e99981d1123181d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Max17190/open-max/releases/download/v2026.12.9/openmax-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3dd4a0721649849225ae431796ff6f8b0a375c3611e7a419794a444d6ef305e5"
+      url "https://github.com/Max17190/open-max/releases/download/v2026.12.10/openmax-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f8063ad82f09ace178606487d2ffc4badcbc97ddadfdeda480c9fe4e329aa238"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Max17190/open-max/releases/download/v2026.12.9/openmax-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6954f2df554d15c11014afac8acff2fb683df67d208e232eb84351c9fe53a2f0"
+      url "https://github.com/Max17190/open-max/releases/download/v2026.12.10/openmax-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4c8883e9f5fe2b5f176c89550652dd0a19615064e04ed37636d5e5ed5e6b2cb4"
     end
   end
   license "MIT"
