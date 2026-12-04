@@ -1,6 +1,6 @@
 class Openmax < Formula
-  desc "A high-performance, self-extensible coding agent harness in Rust, optimized for prompt caching"
-  homepage "https://github.com/Max17190/open-max"
+  desc "MIT Rust terminal coding agent for any model"
+  homepage "https://useopenmax.dev"
   version "2026.12.13"
   if OS.mac?
     if Hardware::CPU.arm?
