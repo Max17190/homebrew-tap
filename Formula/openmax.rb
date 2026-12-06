@@ -1,25 +1,25 @@
 class Openmax < Formula
   desc "MIT Rust terminal coding agent for any model"
   homepage "https://useopenmax.dev"
-  version "2026.12.18"
+  version "2026.12.19"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Max17190/open-max/releases/download/v2026.12.18/openmax-aarch64-apple-darwin.tar.xz"
-      sha256 "9c370c4d62bb33c1dfbc206a518f65d2655ba91190a1fa69d7ce970b27ef721e"
+      url "https://github.com/Max17190/open-max/releases/download/v2026.12.19/openmax-aarch64-apple-darwin.tar.xz"
+      sha256 "5189e193679ec74cda545ad02f1382d4f3bd9ee7423dbc5a760671635826f063"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Max17190/open-max/releases/download/v2026.12.18/openmax-x86_64-apple-darwin.tar.xz"
-      sha256 "3509682cb67d18539a39b8662ec3c267df9a8bc71ce0763125ccdd6c77558b88"
+      url "https://github.com/Max17190/open-max/releases/download/v2026.12.19/openmax-x86_64-apple-darwin.tar.xz"
+      sha256 "87fd2ca721d70b25b331cb310160561569ed80d93bda6385fa01566ab1fd5670"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Max17190/open-max/releases/download/v2026.12.18/openmax-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "dcfc7c72d09a21afdfe82e8df74554d7842c1d27ed877793468bc6db65ad204a"
+      url "https://github.com/Max17190/open-max/releases/download/v2026.12.19/openmax-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d11e08f366e4c80354c317ad6a0e933d320e5ab9144229cead269f5906b669b8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Max17190/open-max/releases/download/v2026.12.18/openmax-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "159dc88e8418bfa84f4b3526e5dc1949854cd3fddc6a6ad9a0e67c96c2c3e029"
+      url "https://github.com/Max17190/open-max/releases/download/v2026.12.19/openmax-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "59f13b822e1fb4b5126e4c3bb64b0baf2f0d0cc988b38ad8f08ee7f56df6b37f"
     end
   end
   license "MIT"
